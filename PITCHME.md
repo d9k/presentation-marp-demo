@@ -3,10 +3,24 @@ marp: true
 lang: en-US
 title: Marp CLI example
 description: Hosting Marp slide deck on the web
-theme: uncover
-transition: fade
+theme: uncover-override
+# transition: fall
+# transition: slide-up 1s
+# theme: uncover
 paginate: true
 _paginate: false
+---
+
+<style scoped>section { font-size: 20px; }</style>
+
+# Header 1
+## Header 2
+### Header 3
+
+<details>__TEST__</details>
+
+Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes.
+
 ---
 
 ![bg opacity](./assets/gradient.jpg)

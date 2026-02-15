@@ -1,0 +1,45 @@
+/* @theme uncover-override */
+
+@import 'uncover';
+
+
+  /* @keyframes marp-outgoing-transition-slide-up {
+    from { transform: translateY(0%); }
+    to { transform: translateY(-100%); }
+  }
+  @keyframes marp-incoming-transition-slide-up {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0%); }
+  } */
+
+/* section { */
+  /* background: #a00;
+  color: #00f; */
+  /* view-transition-name: slide-up;
+  --marp-bespoke-transition-animation-name: slide-up;
+--marp-bespoke-transition-animation-duration: 1s; */
+/* } */
+
+details {
+  background: #a00;
+  color: #00f;
+}
+
+h2 {
+  background: #a00;
+  color: #00f;
+}
+
+/* :root { */
+    /* view-transition-name: slide-up;
+  --marp-bespoke-transition-animation-name: slide-up;
+--marp-bespoke-transition-animation-duration: 1s; */
+/* } */
+
+/* @media screen and (prefers-reduced-motion: reduce) {
+    svg.bespoke-marp-slide * {
+        view-transition-name: inherit !important;
+    }
+} */
+/* @media screen { */
+/* } */
